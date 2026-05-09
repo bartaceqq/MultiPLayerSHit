@@ -1,0 +1,54 @@
+[
+  {
+    "Id": "a1",
+    "Name": "Zakazka A1 - Backup uzly",
+    "Description": "V racku A1 cekaji dva nove backup servery. Pripoj je do pripraveneho switchu a nastav jim unikatni IPv4 adresy ve stejne siti jako zakaznikova gateway.",
+    "IssuerNpcId": "koordinatorka",
+    "RackRoomId": "rack_a1",
+    "RackLabel": "A1",
+    "RouterName": "RTR-A1",
+    "SwitchName": "SW-A1",
+    "Gateway": "10.20.30.1",
+    "SubnetMask": "255.255.255.248",
+    "RewardCredits": 160,
+    "CompletionMessage": "Backup uzly v racku A1 jsou online a pripravene do monitoringu.",
+    "Servers": [
+      {
+        "Id": "srv_a1_01",
+        "Name": "SRV-A1-01"
+      },
+      {
+        "Id": "srv_a1_02",
+        "Name": "SRV-A1-02"
+      }
+    ]
+  },
+  {
+    "Id": "b2",
+    "Name": "Zakazka B2 - Secure aplikacni cluster",
+    "Description": "Produkcni rack B2 je v secure zone. Po vstupu servisni kartou zapoj tri servery do TOR switchu a nastav jim validni a navzajem ruzne IPv4 adresy podle zadane gateway a masky.",
+    "IssuerNpcId": "koordinatorka",
+    "RackRoomId": "rack_b2",
+    "RackLabel": "B2",
+    "RouterName": "RTR-B2",
+    "SwitchName": "SW-B2",
+    "Gateway": "172.16.44.1",
+    "SubnetMask": "255.255.255.248",
+    "RewardCredits": 260,
+    "CompletionMessage": "Aplikacni cluster v secure racku B2 odpovida zadani a muze byt predan zakaznikovi.",
+    "Servers": [
+      {
+        "Id": "srv_b2_01",
+        "Name": "SRV-B2-01"
+      },
+      {
+        "Id": "srv_b2_02",
+        "Name": "SRV-B2-02"
+      },
+      {
+        "Id": "srv_b2_03",
+        "Name": "SRV-B2-03"
+      }
+    ]
+  }
+]

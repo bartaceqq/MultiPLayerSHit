@@ -1,0 +1,8 @@
+{
+  "Port": 13820,
+  "MaxInventorySize": 8,
+  "StartingRoom": "recepce",
+  "StartingCredits": 40,
+  "StartingEnergy": 80,
+  "GoalCompletedOrders": 2
+}

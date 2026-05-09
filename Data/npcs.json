@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "koordinatorka",
+    "Name": "Koordinatorka Nora",
+    "Description": "Ma tablet se seznamem zakazek a hned vi, co kde hori.",
+    "Dialog": "Dnes jedeme dve povinne servisni zakazky. Vezmi si zadani, dojdi do spravneho racku, zapoj servery do switchu a nastav jim spravne IPv4 adresy.",
+    "IsQuestGiver": true
+  },
+  {
+    "Id": "skladnik",
+    "Name": "Skladnik Milan",
+    "Description": "Stoji mezi krabicemi s kabely a vydava material podle potreby.",
+    "Dialog": "Patch kabely, servisni karty i energetaky mam skladem. Kdyz neco chybi, staci nakoupit.",
+    "IsShopkeeper": true,
+    "ShopId": "sklad_datacentra"
+  },
+  {
+    "Id": "auditorka",
+    "Name": "Auditorka Petra",
+    "Description": "Kontroluje, jestli jsou zasahy v secure zone zapsane spravne.",
+    "Dialog": "V produkcni kleci musi sedet vsechno presne: kabelaz, IP adresy i dokumentace."
+  }
+]

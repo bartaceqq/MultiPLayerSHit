@@ -1,0 +1,11 @@
+[
+  {
+    "Id": "bundle_patch",
+    "Name": "Balicek patch kabelu",
+    "Ingredients": [
+      "patch_kabel",
+      "patch_kabel"
+    ],
+    "ResultItemId": "patch_kabel"
+  }
+]

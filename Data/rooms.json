@@ -1,0 +1,84 @@
+[
+  {
+    "Id": "recepce",
+    "Name": "Recepce datacentra",
+    "Description": "Vstupni hala se cteckami karet, obrazovkou incidentu a stolkem koordinatorky. Odtud se rozdeluji vsechny servisni zasahy.",
+    "Exits": {
+      "vychod": "chodba",
+      "sklad": "sklad"
+    },
+    "Items": [
+      "navod_site"
+    ],
+    "Npcs": [
+      "koordinatorka"
+    ]
+  },
+  {
+    "Id": "sklad",
+    "Name": "Sklad materialu",
+    "Description": "Regaly jsou plne kabelu, krabic a servisnich stitku. Tady si technici doplnuji vse, co potrebuji do smeny.",
+    "Exits": {
+      "ven": "recepce"
+    },
+    "Items": [
+      "patch_kabel",
+      "patch_kabel",
+      "energetak"
+    ],
+    "Npcs": [
+      "skladnik"
+    ]
+  },
+  {
+    "Id": "chodba",
+    "Name": "Hlavni servisni chodba",
+    "Description": "Studena chodba mezi saly. Sever vede k otevrenemu racku A1, na vychod jsou dvere do secure zony.",
+    "Exits": {
+      "zapad": "recepce",
+      "sever": "rack_a1",
+      "vychod": "secure_predsin"
+    },
+    "Items": [],
+    "Npcs": []
+  },
+  {
+    "Id": "rack_a1",
+    "Name": "Rack A1",
+    "Description": "Otevreny rack pro bezne zakazky. Router je uz uplinkem spojen se switchem, ale samotne servery cekaji bez kabelu a bez IP konfigurace.",
+    "Exits": {
+      "jih": "chodba"
+    },
+    "Items": [],
+    "Npcs": []
+  },
+  {
+    "Id": "secure_predsin",
+    "Name": "Predsin secure zony",
+    "Description": "Pred tebou je klec s kritickou infrastrukturou. Bez servisni karty se automaticky dvere neodemknou.",
+    "Exits": {
+      "zapad": "chodba",
+      "vychod": "rack_b2"
+    },
+    "Items": [],
+    "Npcs": [],
+    "LockedExits": {
+      "vychod": "servisni_karta"
+    },
+    "LockMessages": {
+      "vychod": "Dvere do secure zony se neotevrou bez servisni karty."
+    }
+  },
+  {
+    "Id": "rack_b2",
+    "Name": "Rack B2",
+    "Description": "Produkcni rack v uzavrene kleci. Switch je propojen s core routerem, ale vsechny tri servery cekaji na pripojeni a spravnou adresaci.",
+    "Exits": {
+      "zapad": "secure_predsin"
+    },
+    "Items": [],
+    "Npcs": [
+      "auditorka"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "sklad_datacentra",
+    "Name": "Sklad datacentra",
+    "Items": [
+      {
+        "ItemId": "patch_kabel",
+        "BuyPrice": 20,
+        "SellPrice": 8
+      },
+      {
+        "ItemId": "servisni_karta",
+        "BuyPrice": 100,
+        "SellPrice": 50
+      },
+      {
+        "ItemId": "energetak",
+        "BuyPrice": 15,
+        "SellPrice": 5
+      }
+    ]
+  }
+]

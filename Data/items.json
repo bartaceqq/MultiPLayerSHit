@@ -1,0 +1,32 @@
+[
+  {
+    "Id": "patch_kabel",
+    "Name": "Patch kabel",
+    "Description": "Kratky sitovy kabel pro propojeni serveru se switchem.",
+    "Value": 12,
+    "Usable": false
+  },
+  {
+    "Id": "servisni_karta",
+    "Name": "Servisni karta",
+    "Description": "Pristupova karta do secure zony datacentra.",
+    "Value": 60,
+    "Usable": false,
+    "IsKey": true
+  },
+  {
+    "Id": "energetak",
+    "Name": "Energetak",
+    "Description": "Plechovka, ktera vrati trochu energie po praci v serverovne.",
+    "Value": 15,
+    "Usable": true,
+    "HealAmount": 25
+  },
+  {
+    "Id": "navod_site",
+    "Name": "Sitovy tahak",
+    "Description": "Strucny tahak k IPv4 adresaci a subnetum pro servisni smenu.",
+    "Value": 5,
+    "Usable": false
+  }
+]

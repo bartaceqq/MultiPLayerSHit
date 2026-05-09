@@ -1,0 +1,9 @@
+bin/
+obj/
+Client/**/bin/
+Client/**/obj/
+Logs/*.log
+SaveData/*.json
+*.user
+*.suo
+.DS_Store

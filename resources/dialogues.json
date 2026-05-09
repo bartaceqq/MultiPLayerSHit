@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "nora_intro",
+    "NpcId": "koordinatorka",
+    "Text": "Mas ticket? Super. Vezmi kabel, nastav IP a pak zkus ping."
+  },
+  {
+    "Id": "milan_shop",
+    "NpcId": "skladnik",
+    "Text": "Kdyz neco nesviti, kup kabel navic. A kdyz jsi unaveny, energetak."
+  },
+  {
+    "Id": "petra_secure",
+    "NpcId": "auditorka",
+    "Text": "V secure racku musis dolozit, ze ping prosel na kazdem serveru."
+  }
+]
